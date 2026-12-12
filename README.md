@@ -17,3 +17,13 @@ It is intended for visualization, mechanical reference, rendering, and education
 Since the file is somewhat large, the original .sc file has not been uploaded yet.
 
 > Note: This model is for visualization and study purposes, not a production engineering drawing.
+
+
+
+| Front ISO | Rear Accessories |
+| --- | --- |
+| ![01_front_iso](01_front_iso.png) | ![02_rear_accessories](02_rear_accessories.png) |
+
+| Section XZ Cranktrain | Section YZ Gears & Cams |
+| --- | --- |
+| ![03_section_XZ_cranktrain](03_section_XZ_cranktrain.png) | ![04_section_YZ_gears_cams](04_section_YZ_gears_cams.png) |
